@@ -1,0 +1,35 @@
+{
+  "fund_name": "Vanguard International Shares Index Fund",
+  "manager": null,
+  "apir_code": "VAN0003AU",
+  "asset_class": "International shares",
+  "investment_objective": "Vanguard International Shares Index Fund seeks to track the return of the MSCI World ex-Australia Index (with net dividends reinvested) in Australian dollars before taking into account fees, expenses and tax.",
+  "benchmark": "MSCI World ex-Australia (with net dividends reinvested) in Australian dollars Index",
+  "inception_date": "06 June 1997",
+  "as_at_date": "31 October 2026",
+  "fum_aud_m": 59479.0,
+  "management_fee_pct": 0.18,
+  "performance_fee": null,
+  "returns_pct": {
+    "1y": 4.3,
+    "3y_pa": 18.18,
+    "5y_pa": 12.06,
+    "since_inception_pa": 8.02
+  },
+  "top_holdings": [
+    "Apple Inc.",
+    "NVIDIA Corp.",
+    "Microsoft Corp.",
+    "Alphabet Inc.",
+    "Amazon.com Inc.",
+    "Broadcom Inc.",
+    "Meta Platforms Inc.",
+    "Tesla Inc.",
+    "Eli Lilly & Co.",
+    "Micron Technology Inc."
+  ],
+  "key_risks": [
+    "Exposure to fluctuating foreign currencies; the fund does not hedge foreign currency exposure to the Australian dollar."
+  ],
+  "analyst_summary": "The fund seeks to track the MSCI World ex-Australia Index (with net dividends reinvested) in Australian dollars. It provides low-cost exposure to many of the world\u2019s largest companies in major developed countries and held 1,217 securities, with a total fund size of $59,479.0 million as at 31 October 2026. The wholesale class size is $33,261.9 million, the management fee is 0.18% p.a., and the fund is unhedged to the Australian dollar (exposed to fluctuating foreign currencies)."
+}

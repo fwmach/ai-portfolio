@@ -1,0 +1,37 @@
+{
+  "fund_name": "Arrowstreet Global Equity Fund",
+  "manager": "Arrowstreet Capital, Limited Partnership (Boston, US)",
+  "apir_code": "MAQ0464AU",
+  "asset_class": null,
+  "investment_objective": "Aims to achieve a long-term total return (before fees and expenses) that exceeds the MSCI All Country World ex Australia Index, in $A unhedged with net dividends reinvested (Benchmark).",
+  "benchmark": "MSCI All Country World ex Australia Index, in $A unhedged with net dividends reinvested",
+  "inception_date": "18 December 2006",
+  "as_at_date": "31 October 2026",
+  "fum_aud_m": 12282.3,
+  "management_fee_pct": 1.28,
+  "performance_fee": null,
+  "returns_pct": {
+    "1y": 13.64,
+    "3y_pa": 21.48,
+    "5y_pa": 15.55,
+    "since_inception_pa": 11.08
+  },
+  "top_holdings": [
+    "Microsoft Corp (6.08%)",
+    "Amazon.Com Inc (3.21%)",
+    "Apple Inc (2.84%)",
+    "Alphabet Inc (2.79%)",
+    "Nvidia Corp (2.67%)",
+    "ASML Holding NV (2.28%)",
+    "Mastercard Inc (2.24%)",
+    "Medtronic PLC (1.94%)",
+    "Equinor Asa (1.78%)",
+    "Kioxia Hldgs Corp (1.58%)"
+  ],
+  "key_risks": [
+    "Past performance is not a reliable indicator of future performance.",
+    "The investor is subject to investment risk including possible delays in repayment and loss of income and principal invested.",
+    "Forward-looking statements in the report are subject to various risks and uncertainties and actual events or results may differ materially from those reflected."
+  ],
+  "analyst_summary": "The Arrowstreet Global Equity Fund is a benchmark-aware, quantitatively managed global equity fund run by Arrowstreet Capital, Limited Partnership (Boston, US). As at 31 October 2026 the Fund had A$12,282.3m FUM, was overweight Information Technology (37.73%) and North America (62.98%), and returned -2.84% net in October 2026 and 13.64% net over the 1 year to that date. Top holdings included Microsoft, Amazon, Apple and Alphabet."
+}
